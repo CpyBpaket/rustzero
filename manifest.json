@@ -1,57 +1,32 @@
 {
-  "version": 1,
-  "minecraft": "1.21.11",
-  "loader": "fabric",
-  "mods": [
-    {
-      "name": "WI-Zoom-1.7-MC1.21.11.jar",
-      "sha256": "5ad1432d2d0666fdbeb304a25af740682229de59568188f0f5390cbe419a7bb8",
-      "size": 151047
+      "name": "RUSTZERO-World-1.21.11.jar",
+      "sha256": "bc5580849ffc9c4cda97245c0c1e40d2df0b84baea195792820bd1834f0986cd",
+      "size": 23795160
     },
     {
-      "name": "codelockui-1.0.8.jar",
-      "sha256": "88e3a5bcf973af673668e34b21f1adce3578f5e8cc3f9983cff114b38085f645",
-      "size": 11919
-    },
-    {
-      "name": "dasdb.jar",
-      "sha256": "e79a25f723e39615df8f2d4e8df7faa1e3760abf2978743208aa355575db888d",
-      "size": 30013
-    },
-    {
-      "name": "fabric-api-0.141.6-1.21.11.jar",
-      "sha256": "bdff7fd7e220085cfad2ff9b1f40dde6534ae0b96cf378f97a374bc54cb9ed0f",
-      "size": 2426039
-    },
-    {
-      "name": "geckolib-fabric-1.21.11-5.4.5.jar",
-      "sha256": "9ce5452528a4934e561bc847bf655a05a1b2c6ba2f161963ba5cb884fe0a0c1a",
-      "size": 822664
-    },
-    {
-      "name": "itemscroller-fabric-1.21.11-0.30.8.jar",
-      "sha256": "cf02bf0a93a8adbbf4d32280fee2ada3e20f0e1454b9dd196eb79af4f6754a4d",
-      "size": 232017
-    },
-    {
-      "name": "malilib-fabric-1.21.11-0.27.20.jar",
-      "sha256": "48461c24a560c68afc4042545b654d8d5ea3796a9339681485aed76a326f6ef3",
-      "size": 2161348
-    },
-    {
-      "name": "rustchat-1.0.0.jar",
-      "sha256": "454763f01ab86d00f69918827b364e155456ca57097d00b02c119b56b6212e13",
-      "size": 13659
-    },
-    {
-      "name": "rustui-1.0.0.jar",
-      "sha256": "92ec838b6afb7c98c1c4ad6e0e2fd4946599ab1daf1d1c81c372a8152c6e9e02",
-      "size": 124090
+      "name": "satchelpreview-1.1.0.jar",
+      "sha256": "c4b09da80b3d26ee8940b730a9c3b88856737910b0215b419b915f3c56ece1ad",
+      "size": 10509
     },
     {
       "name": "sleepbag-rename-1.0.0.jar",
       "sha256": "ba794f0386b4b1ca7bf8b28985d0b8e193b71817582cf58a25a6453a91da70a2",
       "size": 2629308
+    },
+    {
+      "name": "sodium-fabric-0.8.15-beta.2-mc1.21.11.jar",
+      "sha256": "0771f9c87490e7054c9f4195b4c16d52ca49bd96b007d3bb2712b51bd80480ac",
+      "size": 1915380
+    },
+    {
+      "name": "upgradeui-1.0.0.jar",
+      "sha256": "5a57dcc50b9501ec8222654f1d8ab49dada59e034ad2729c520e8748470a4045",
+      "size": 8118
+    },
+    {
+      "name": "WI-Zoom-1.7-MC1.21.11.jar",
+      "sha256": "5ad1432d2d0666fdbeb304a25af740682229de59568188f0f5390cbe419a7bb8",
+      "size": 151047
     }
   ]
 }
